@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.hero .container {
+  height: auto;
+  max-width: 1440px;
+  padding-inline: 120px;
+  padding-top: 80px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.post_card {
+  height: auto;
+  max-width: 900px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  .post_header {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 8px;
+
+    span {
+      font-size: 40px;
+    }
+
+    h1 {
+      font-size: 64px;
+    }
+
+    p {
+      font-size: 32px;
+    }
+  }
+
+  .article_metadata {
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    gap: 32px;
+
+    li {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+    }
+  }
+}
+
+.author_card {
+  width: 270px;
+  height: auto;
+  padding: 16px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+
+  background-color: rgba(78, 164, 135, 0.2);
+  border-radius: 30px;
+
+  .author_name {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    font-size: 18px;
+  }
+
+  p {
+    margin: 0;
+  }
+}
