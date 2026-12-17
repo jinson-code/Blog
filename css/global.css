@@ -117,7 +117,4 @@ p {
   display: flex;
   margin-inline: auto;
   padding: 0 clamp(16px, calc(9.2857vw - 13.7143px), 120px);
-  @media (min-width: 1441px) {
-    padding: 0;
-  }
 }
