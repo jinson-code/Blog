@@ -1,41 +1,120 @@
 /* palanquin-regular - latin */
 @font-face {
-  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
   font-family: 'Palanquin';
   font-style: normal;
   font-weight: 400;
-  src: url('./assets/fonts/palanquin-v17-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('./assets/fonts/palanquin-v17-latin-regular.woff2') format('woff2');
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
+
 /* palanquin-700 - latin */
 @font-face {
-  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
   font-family: 'Palanquin';
   font-style: normal;
   font-weight: 700;
-  src: url('./assets/fonts/palanquin-v17-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('./assets/fonts/palanquin-v17-latin-700.woff2') format('woff2');
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
 /* arima-regular - latin */
 @font-face {
-  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
   font-family: 'Arima';
   font-style: normal;
   font-weight: 400;
-  src: url('./assets/fonts/arima-v7-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('./assets/fonts/arima-v7-latin-regular.woff2') format('woff2');
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
+
 /* arima-500 - latin */
 @font-face {
-  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
   font-family: 'Arima';
   font-style: normal;
   font-weight: 500;
-  src: url('./assets/fonts/arima-v7-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('./assets/fonts/arima-v7-latin-500.woff2') format('woff2');
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
+
 /* arima-700 - latin */
 @font-face {
-  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
   font-family: 'Arima';
   font-style: normal;
   font-weight: 700;
-  src: url('./assets/fonts/arima-v7-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('./assets/fonts/arima-v7-latin-700.woff2') format('woff2');
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  background-color: initial;
+  border: initial;
+  box-sizing: border-box;
+  position: relative;
+  font-family: 'Palanquin', Arial, Helvetica, sans-serif;
+  line-height: 1;
+  scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Arima';
+}
+
+h1 {
+  font-size: clamp(40px, calc(2.1429vw + 33.1429px), 64px);
+  &.yellow-font {
+    color: #f1c953;
+  }
+}
+
+h2 {
+  font-size: clamp(40px, calc(1.0714vw + 36.5714px), 52px);
+  &.green-font {
+    color: #4ea487;
+  }
+}
+
+h3 {
+  font-size: clamp(20px, calc(1.0714vw + 16.5714px), 32px);
+}
+
+.green-background {
+  background-color: #4ea487;
+  /* Hero und Tipps Opazität 20% */
+}
+
+.green-font {
+  color: #4ea487;
+}
+
+.yellow-background {
+  background-color: #f1c953;
+}
+
+.yellow-font {
+  color: #f1c953;
+}
+
+p {
+  font-size: clamp(16px, calc(0.7143vw + 13.7143px), 24px);
+}
+
+.content {
+  width: 100%;
+  height: 100%;
+  max-width: 1440px;
+  display: flex;
+  margin-inline: auto;
+  padding: 0 clamp(16px, calc(9.2857vw - 13.7143px), 120px);
 }
