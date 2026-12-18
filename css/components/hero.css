@@ -1,27 +1,14 @@
-* {
-  margin: 0;
-  box-sizing: border-box;
-}
-
-.hero .container {
-  height: auto;
-  max-width: 1440px;
-  padding-inline: 120px;
-  padding-top: 80px;
-  margin: 0 auto;
-
-  display: flex;
+.hero .content {
+  padding-top: clamp(24px, calc(5vw + 8px), 80px);
   justify-content: space-between;
-  align-items: flex-start;
 }
 
 .post_card {
   height: auto;
   max-width: 900px;
-
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: clamp(16px, calc(2.1429vw + 9.1429px), 40px);
 
   .post_header {
     display: flex;
@@ -30,24 +17,21 @@
     gap: 8px;
 
     span {
-      font-size: 40px;
+      font-size: clamp(20px, calc(1.7857vw + 14.2857px), 40px);
     }
-
-    h1 {
-      font-size: 64px;
-    }
-
     p {
-      font-size: 32px;
+      font-size: clamp(18px, calc(1.25vw + 14px), 32px);
     }
   }
 
   .article_metadata {
-    padding: 0;
-    margin: 0;
-
     display: flex;
     gap: 32px;
+    font-size: clamp(12px, calc(0.3571vw + 10.8571px), 16px);
+
+    img {
+      width: clamp(16px, calc(0.3571vw + 14.8571px), 20px);
+    }
 
     li {
       list-style: none;
@@ -60,13 +44,13 @@
 }
 
 .author_card {
-  width: 270px;
+  width: 275px;
   height: auto;
   padding: 16px;
-
   display: flex;
   flex-direction: column;
   align-items: center;
+  flex-shrink: 0;
   gap: 16px;
 
   background-color: rgba(78, 164, 135, 0.2);
@@ -76,11 +60,56 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-
-    font-size: 18px;
   }
 
   p {
+    font-size: 16px;
     margin: 0;
   }
 }
+
+@media screen and (max-width: 768px) {
+  .hero .content {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .post_card .article_metadata {
+    flex-wrap: wrap;
+    gap: 8px 8px;
+  }
+}
+
+/* 
+1.line-height: 1.2 bzw 120%;
+
+@media (max-width: 767px) {
+  h1 {
+    line-height: 1;
+  }
+}
+
+2.&.yellow-font {
+    color: #f1c953;
+  }
+  &.green-font {
+    color: #4ea487;
+  }
+
+  new class:
+
+  .light-green-background {
+    background-color: rgba(78, 164, 135, 0.2)
+  }
+
+3. font-weight:
+h1 700
+h2 700
+h3 500
+
+4. Secondary braun color for h3, share section, Hero, home : rgba(84, 55, 13, 1)
+
+5. Impressum > imprint, components.css delete 
+
+*/
