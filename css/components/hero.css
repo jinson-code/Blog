@@ -80,36 +80,3 @@
     gap: 8px 8px;
   }
 }
-
-/* 
-1.line-height: 1.2 bzw 120%;
-
-@media (max-width: 767px) {
-  h1 {
-    line-height: 1;
-  }
-}
-
-2.&.yellow-font {
-    color: #f1c953;
-  }
-  &.green-font {
-    color: #4ea487;
-  }
-
-  new class:
-
-  .light-green-background {
-    background-color: rgba(78, 164, 135, 0.2)
-  }
-
-3. font-weight:
-h1 700
-h2 700
-h3 500
-
-4. Secondary braun color for h3, share section, Hero, home : rgba(84, 55, 13, 1)
-
-5. Impressum > imprint, components.css delete 
-
-*/
