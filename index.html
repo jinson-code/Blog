@@ -12,35 +12,92 @@
 </head>
 
 <body>
-    <header class="green" style="height: 10px;">Auf Ulrich warten</header>
+    <header>Auf Ulrich warten</header>
     <main>
-        <div class="hero yellow">
-            <h1>Landing</h1>
+        <div class="hero">
+
+            <img src="assets/img/home-hero-background.jpg" alt="">
+            <div class="content">
+
+                <h1>Cappadocia</h1>
+                <p>From sunrise balloons to hidden cave dwellings, every moment feels unreal in the best way.</p>
+            </div>
         </div>
         <div class="content">
 
             <section class="hightlights-section">
-                <h2><img src="" alt="">Einleitung</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi reiciendis nulla nesciunt qui odit
-                    eveniet ea, recusandae error dolor voluptatum deleniti a eos at dolores architecto? Ipsam nemo saepe
-                    cum!</p>
+                <h2 class="green-font"><img src="assets/icons/highlights.svg" alt="">Highlights</h2>
+                <p>From the vibrant cultures of Asia to the sun-drenched islands of the Caribbean and the serene<br>
+                    landscapes of Scandinavia, each destination offers a distinct way to explore the world. </p>
+                <img src="assets/img/home-carousel-01.jpg" width="100%" alt="Slider">
             </section>
             <section class="faq-section">
-                <h2><img src="" alt="">Fragen</h2>
-                <details>
-                    <summary>Zusammenfassung Punkt 1</summary>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam non eveniet totam sint nam
-                        itaque enim dolorem blanditiis sit unde, tempora tenetur quam omnis eius asperiores repellat
-                        suscipit exercitationem! Quo.</p>
-                </details>
+                <h2><img src="assets/icons/faq.svg" alt="">Fragen</h2>
+                <div class="accordion">
+
+                    <details name="accordion">
+                        <summary>What’s the story behind my travel blog?</summary>
+                        <p>This blog grew out of my passion for exploring new places, discovering different cultures,
+                            and sharing experiences that inspire others to travel.</p>
+                    </details>
+
+                    <details name="accordion">
+                        <summary>How do I plan, document, and share my travels?</summary>
+                        <p>I combine careful planning with spontaneous discoveries, capturing my journeys through
+                            photography, personal stories, and practical travel tips.</p>
+                    </details>
+
+                    <details name="accordion">
+                        <summary>How can brands, companies, or fellow creators collaborate with me or get in touch?
+                        </summary>
+                        <p>I’m always open to creative collaborations and exciting partnerships. Feel free to reach out
+                            through my contact form.</p>
+                    </details>
+
+                    <details name="accordion">
+                        <summary>How can readers support this blog and the work behind it?</summary>
+                        <p>You can support my work by reading and sharing my articles, following my journey, and
+                            recommending the blog to fellow travellers.</p>
+                    </details>
+
+                </div>
             </section>
             <section class="contact-section">
                 <h2>
-                    <img src="" alt=""> Kontakt
+                    <img src="assets/icons/contact.svg" alt=""> Kontakt
                 </h2>
+                <p>Have a question or an idea to collaborate?<br>
+                    Get in touch—I’d love to hear from you and explore how we can work together. </p>
+                <form class="contact-form">
+                    <label>
+                        What's your name?
+                        <input type="text" name="firstname" required>
+                    </label>
+
+                    <label>
+                        What's your email?
+                        <input type="text" name="lastname" required>
+                    </label>
+
+                    <label class="message">
+                        How can I help?
+                        <input type="text" name="message" required>
+                    </label>
+
+                    <label class="privacy">
+                        <input type="checkbox" name="privacy" required>
+                        <span>
+                            I've read the 
+                            <a href="privacy-policy.html">Privacy Policy</a>
+                            and agree to the processing of my data as outlined.
+                        </span>
+                    </label>
+
+                    <button type="submit">Send</button>
+                </form>
             </section>
     </main>
-    <footer class="green" style="height: 10px;">Auf Ulrich warten</footer>
+    <footer>Auf Ulrich warten</footer>
     </div>
 </body>
 
