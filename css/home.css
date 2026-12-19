@@ -60,8 +60,7 @@
           }
 
           @media (min-width: 1600px) {
-
-              align-items: center;
+              /*align-items: center;
 
               h1,
               p {
@@ -74,7 +73,12 @@
 
               p {
                   font-size: 30px;
-              }
+              }*/
+
+          }
+
+          @media (min-width: 2500px) {
+              max-width: clamp(1600px, calc(187.5vw - 1100px), 2500px);
 
           }
 
