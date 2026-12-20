@@ -1,0 +1,18 @@
+.weather-section .content {
+  padding-top: 40px;
+  flex-direction: column;
+  gap: clamp(32px, calc(5.1786vw + 15.4286px), 90px);
+}
+
+.rain-graph {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+
+  img {
+    width: clamp(285px, calc(31.6964vw + 183.5714px), 640px);
+    height: clamp(180px, calc(22.3214vw + 108.5714px), 430px);
+    object-fit: cover;
+  }
+}
