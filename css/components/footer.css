@@ -1,0 +1,129 @@
+footer {
+    background-color: var(--green);
+}
+
+.footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 60px 120px;
+    margin: 0px;
+
+}
+
+.footer-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-info {
+
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 72px;
+
+    color: white;
+    font-size: 16px;
+
+    a {
+        color: white;
+        text-decoration: none;
+    }
+}
+
+.copyright {
+
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 4px;
+
+    img {
+        width: 24px;
+        height: 24px;
+    }
+
+    font-size: 18px;
+}
+
+.nav-bar-social-icons ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    gap: 16px;
+}
+
+#tiktok-logo {
+    width: 32px;
+    height: 32px;
+}
+
+#youtube {
+    width: 44px;
+    height: 32px;
+}
+
+#facebook {
+    width: 32px;
+    height: 32px;
+}
+
+#instagram {
+    width: 32px;
+    height: 32px;
+}
+
+.footer-bottom {
+    width: 100%;
+    background-color: var(--yellow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px;
+    gap: 64px;
+    padding: 24px 25px;
+}
+
+.menu-bar-mob {
+    width: 100%;
+    gap: 48px;
+}
+
+.menu-bar-mob ul {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+#home-logo {
+    width: 31px;
+    height: 34px;
+}
+
+#highlights-logo {
+    width: 32.59px;
+    height: 32.59px;
+}
+
+#faq-logo {
+    width: 30px;
+    height: 34.33px;
+}
+
+#contact-logo {
+    width: 30px;
+    height: 34.29px;
+}
+
+
+@media screen and (min-width: 700px) {
+    #mobil-menu-bar {
+        display: none;
+    }
+
+}
