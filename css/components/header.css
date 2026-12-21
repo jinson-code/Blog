@@ -1,0 +1,71 @@
+.header {
+    width: 100%;
+    background-color: var(--green);
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 102px;
+    margin: 0px;
+    padding-left: 146px;
+    padding-top: 32px;
+    padding-bottom: 32px;
+
+    .header img {
+        width: 72px;
+        height: 72px;
+    }
+}
+
+.nav-bar {
+    width: 100%;
+}
+
+.nav-bar ul {
+    width: 100%;
+    display: flex;
+    justify-content: left;
+    gap: 72px;
+    list-style-type: none;
+}
+
+.nav-bar a {
+    color: white;
+    font-family: 'Arima';
+    font-weight: 700;
+    font-weight: bold;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+#highlights:hover {
+    content: url(/assets/icons/highlights_hover.svg);
+}
+
+#faq:hover {
+    content: url(/assets/icons/faq_hover.svg);
+}
+
+#contact:hover {
+    content: url(/assets/icons/contact_hover.svg);
+}
+
+/*
+#highlights:active {
+    color: var(--yellow);
+} */
+
+.nav-bar a:focus {
+    color: var(--yellow);
+}
+
+@media screen and (max-width: 900px) {
+    .nav-bar a {
+        display: none;
+    }
+
+    .header {
+        justify-content: space-between;
+
+    }
+
+}
