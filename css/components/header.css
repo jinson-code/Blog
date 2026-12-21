@@ -1,6 +1,3 @@
-
-
-
 .header {
     width: 100%;
     background-color: var(--green);
@@ -33,19 +30,22 @@
 
 .nav-bar a {
     color: white;
+    font-family: 'Arima';
+    font-weight: 700;
+    font-weight: bold;
     font-size: 24px;
     text-decoration: none;
 }
 
-#highlights:hover::after {    
+#highlights:hover {
     content: url(/assets/icons/highlights_hover.svg);
 }
 
-#faq:hover::after {
+#faq:hover {
     content: url(/assets/icons/faq_hover.svg);
 }
 
-#contact:hover::after {
+#contact:hover {
     content: url(/assets/icons/contact_hover.svg);
 }
 
@@ -59,8 +59,8 @@
     }
 
     .header {
-        justify-content:space-between;
-       
+        justify-content: space-between;
+
     }
 
 }
