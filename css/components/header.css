@@ -49,7 +49,12 @@
     content: url(/assets/icons/contact_hover.svg);
 }
 
-.nav-bar a:active {
+/*
+#highlights:active {
+    color: var(--yellow);
+} */
+
+.nav-bar a:focus {
     color: var(--yellow);
 }
 
