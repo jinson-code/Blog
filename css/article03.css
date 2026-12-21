@@ -1,27 +1,27 @@
 .article-content,
-.weather-section,
-.statistics-section {
+.statistics-section,
+.weather-section {
   display: flex;
   flex-direction: column;
-  gap: clamp(32px, calc(5.1786vw + 15.4286px), 90px);
+  gap: clamp(40px, calc(4.4643vw + 25.7143px), 90px);
 }
 
 .rain-graph {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 24px;
+  gap: clamp(16px, calc(0.7143vw + 13.7143px), 24px);
 
   img {
     width: clamp(285px, calc(31.6964vw + 183.5714px), 640px);
     height: clamp(180px, calc(22.3214vw + 108.5714px), 430px);
-    object-fit: cover;
   }
 }
 
 .statistics-container {
-  display: flex;
-  gap: clamp(32px, calc(5.1786vw + 15.4286px), 80px);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(32px, calc(4.2857vw + 18.2857px), 80px);
 
   .statistic-card {
     display: flex;
@@ -33,12 +33,23 @@
   .statistic-card-info {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: clamp(16px, calc(0.7143vw + 13.7143px), 24px);
+
+    h3 {
+      text-align: center;
+    }
   }
 
   img {
-    width: clamp(285px, calc(20.9821vw + 217.8571px), 520px);
-    height: clamp(260px, calc(18.75vw + 200px), 470px);
-    object-fit: cover;
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    align-self: center;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .statistics-container {
+    grid-template-columns: 1fr;
   }
 }
