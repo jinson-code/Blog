@@ -1,3 +1,6 @@
+
+
+
 .header {
     width: 100%;
     background-color: var(--green);
@@ -16,11 +19,8 @@
     }
 }
 
-
-
 .nav-bar {
     width: 100%;
-
 }
 
 .nav-bar ul {
@@ -37,11 +37,30 @@
     text-decoration: none;
 }
 
-.nav-bar a:hover {
-    display: none;
-    
+#highlights:hover::after {    
+    content: url(/assets/icons/highlights_hover.svg);
+}
+
+#faq:hover::after {
+    content: url(/assets/icons/faq_hover.svg);
+}
+
+#contact:hover::after {
+    content: url(/assets/icons/contact_hover.svg);
 }
 
 .nav-bar a:active {
     color: var(--yellow);
+}
+
+@media screen and (max-width: 900px) {
+    .nav-bar a {
+        display: none;
+    }
+
+    .header {
+        justify-content:space-between;
+       
+    }
+
 }
