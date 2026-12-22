@@ -4,56 +4,142 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="./css/global.css" />
-    <link rel="stylesheet" href="./css/components/hero.css" />
+    <link rel="stylesheet" href="/css/global.css" />
+    <link rel="stylesheet" href="/css/components/hero.css" />
+    <link rel="stylesheet" href="/css/article03.css" />
+    <link rel="stylesheet" href="/css/components/share_section.css" />
   </head>
   <body>
-    <section class="hero">
-      <div class="article-info">
-        <div class="article-header">
-          <span class="article-subtitle">Where the Ocean Meets Your Soul </span>
-          <h1>The World’s Most Breathtaking Beaches</h1>
-          <p class="article-description">
-            From powder-soft white sands to dramatic coastlines kissed by turquoise waves, these
-            beaches are more than destinations — they’re feelings.
+    <header></header>
+
+    <main>
+      <article class="content article-content">
+        <section class="hero">
+          <div class="article-info">
+            <div class="article-header">
+              <span class="article-subtitle">Where the Ocean Meets Your Soul </span>
+              <h1>The World’s Most Breathtaking Beaches</h1>
+              <p class="article-description">
+                From powder-soft white sands to dramatic coastlines kissed by turquoise waves, these
+                beaches are more than destinations — they’re feelings.
+              </p>
+            </div>
+
+            <ul class="article-meta">
+              <li>
+                <img src="assets/icons/date.svg" alt="" />
+                <span>Date: <time datetime="2026-01-26">26.01.2026</time></span>
+              </li>
+              <li>
+                <img src="assets/icons/reading-time.svg" alt="" />
+                <span>Reading time: 6 min.</span>
+              </li>
+              <li>
+                <img src="assets/icons/reads.svg" alt="" />
+                <span>Read: 164</span>
+              </li>
+              <li>
+                <img src="assets/icons/share.svg" alt="" />
+                <span>Shared: 18</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="author-card">
+            <img src="./assets/img/author-woman.png" alt="Tamara Wallker" />
+
+            <div class="author-info">
+              <strong>Tamara Wallker</strong>
+              <span>Author</span>
+            </div>
+
+            <p class="author-bio">
+              I’ve been traveling since 2017, chasing moments instead of plans. I’m fascinated by
+              snakes, love sharks, would happily spend weeks deep in the jungle, and can never get
+              enough papaya. As long as there’s a next destination, I know I’m exactly where I’m
+              meant to be.
+            </p>
+          </aside>
+        </section>
+
+        <section class="weather-section">
+          <p class="weather-info">
+            Choosing the perfect time for a beach vacation is just as important as choosing the
+            destination itself. Weather conditions, seasonal temperatures, and rainfall can
+            significantly influence your travel experience. While some destinations offer sunshine
+            throughout most of the year, others have distinct rainy and dry seasons. <br />
+            Pattaya, one of Thailand’s most popular coastal destinations, is a great example of how
+            seasonal weather patterns can affect your holiday plans.
           </p>
-        </div>
+          <figure class="rain-graph">
+            <figcaption><h3>Rain periods in Pattaya</h3></figcaption>
+            <img
+              src="/assets/img/rain-periods.png"
+              alt="Seasonal rainfall in Pattaya, measured in millimeters"
+            />
+          </figure>
+          <p class="rain-graph-description">
+            The chart above illustrates how rainfall in Pattaya varies throughout the year.
+            According to the graph, rainfall increases during spring, reaches its highest level in
+            summer, and gradually decreases towards winter. <br />
+            Travelers looking for sunny days, calm waters, and outdoor activities may prefer
+            visiting during the drier months. However, traveling during the rainy season can also
+            offer advantages, including fewer tourists, lower accommodation prices, and a more
+            peaceful atmosphere.
+          </p>
+        </section>
 
-        <ul class="article-meta">
-          <li>
-            <img src="assets/icons/date.svg" alt="" />
-            <span>Date: <time datetime="2026-01-26">26.01.2026</time></span>
-          </li>
-          <li>
-            <img src="assets/icons/reading-time.svg" alt="" />
-            <span>Reading time: 6 min.</span>
-          </li>
-          <li>
-            <img src="assets/icons/reads.svg" alt="" />
-            <span>Read: 164</span>
-          </li>
-          <li>
-            <img src="assets/icons/share.svg" alt="" />
-            <span>Shared: 18</span>
-          </li>
-        </ul>
-      </div>
+        <section class="statistics-section">
+          <div class="statistics-container">
+            <section class="statistic-card">
+              <div class="statistic-card-info">
+                <h3>Popular beach activities</h3>
+                <p>
+                  Beach vacations offer a wide variety of activities for every type of traveler.
+                  Snorkeling leads the chart with 30%, followed by sunbathing and beach sports at
+                  25% each. Swimming accounts for the remaining 20%, making it another popular
+                  choice among beach visitors.
+                </p>
+              </div>
 
-      <aside class="author-card">
-        <img src="./assets/img/author-woman.png" alt="Tamara Wallker" />
+              <img
+                src="/assets/img/beach-activities-graph.jpg"
+                alt="the most popular beach activities"
+              />
+            </section>
 
-        <div class="author-info">
-          <strong>Tamara Wallker</strong>
-          <span>Author</span>
-        </div>
+            <section class="statistic-card">
+              <div class="statistic-card-info">
+                <h3>Accommodation expenses</h3>
+                <p>
+                  Accommodation costs vary depending on the level of comfort and available
+                  amenities. The chart compares nightly prices across four options, ranging from
+                  budget-friendly hostels at $20 to luxury resorts at $60 per night.
+                </p>
+              </div>
 
-        <p class="author-bio">
-          I’ve been traveling since 2017, chasing moments instead of plans. I’m fascinated by
-          snakes, love sharks, would happily spend weeks deep in the jungle, and can never get
-          enough papaya. As long as there’s a next destination, I know I’m exactly where I’m meant
-          to be.
-        </p>
-      </aside>
-    </section>
+              <img
+                src="/assets/img/accommodations-costs-graph.jpg"
+                alt="average cost per night for an apartment"
+              />
+            </section>
+          </div>
+          <p>
+            Planning the perfect beach vacation involves finding the right balance between
+            adventure, relaxation, and budget. Whether you enjoy exploring colorful underwater
+            worlds, playing beach volleyball, or simply relaxing under the warm sun, there is a
+            coastal destination that suits your preferences. <br />
+            Choosing the right accommodation can also make a significant difference to your travel
+            experience. Budget-friendly hotels and hostels allow travelers to spend more on local
+            attractions, excursions, and traditional cuisine, while luxury resorts offer additional
+            comfort and exclusive services. <br />
+            With a little preparation, you can discover breathtaking beaches, experience new
+            cultures, and create unforgettable memories without exceeding your budget.
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer></footer>
   </body>
 </html>
