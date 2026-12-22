@@ -7,6 +7,10 @@
 /* justify-content: center;
 }*/
  
+p, ul {
+    font-size: var(--font-size);
+}
+
 .article02-content,
 .top-section,
 .text-section {
