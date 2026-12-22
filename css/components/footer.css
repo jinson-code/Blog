@@ -12,7 +12,7 @@ footer {
 } */
 
 .footer-top {
-  /*  width: 100%; */
+    /*  width: 100%; */
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -21,6 +21,7 @@ footer {
 }
 
 .footer-info {
+    position: relativ;
     display: flex;
     justify-content: left;
     align-items: center;
@@ -35,7 +36,6 @@ footer {
 }
 
 .copyright {
-
     display: flex;
     justify-content: left;
     align-items: center;
@@ -62,17 +62,17 @@ footer {
     height: 32px;
 }
 
-#youtube {
+#youtube-logo {
     width: 44px;
     height: 32px;
 }
 
-#facebook {
+#facebook-logo {
     width: 32px;
     height: 32px;
 }
 
-#instagram {
+#instagram-logo {
     width: 32px;
     height: 32px;
 }
@@ -120,10 +120,67 @@ footer {
     height: 34.29px;
 }
 
+@media screen and (max-width: 1200px) {
+    .footer-info {
+        gap: clamp(30px, 5dvw, 60px);
+    }
+}
 
-@media screen and (min-width: 700px) {
+@media screen and (max-width: 1000px) {
+    .footer-info {
+        gap: clamp(15px, 3dvw, 40px);
+    }
+}
+
+@media screen and (max-width: 850px) {
+    .footer-top {
+        justify-content: space-between;
+    }
+
+    .footer-info {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+}
+
+@media screen and (max-width: 720px) {
+
+    .copyright {
+        font-size: 16px;
+    }
+
+    .footer-top {
+        padding: 30px 24px;
+    }
+
+    .menu-bar-mob {
+        padding: 24px 25px;
+    }
+
+    #tiktok-logo {
+        width: 24px;
+        height: 24px;
+    }
+
+    #youtube-logo {
+        width: 33px;
+        height: 24px;
+    }
+
+    #facebook-logo {
+        width: 24px;
+        height: 24px;
+    }
+
+    #instagram-logo {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+@media screen and (min-width: 720px) {
     #mobil-menu-bar {
         display: none;
     }
-
 }
