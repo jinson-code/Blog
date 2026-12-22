@@ -1,0 +1,53 @@
+.tip-section, 
+.article-content {
+    display: flex;
+    flex-direction: column;
+    padding-top: clamp(24px, calc(5vw + 8px), 80px);
+    justify-content: center;
+    align-items: center;
+}
+
+.tip-card {
+    max-width: 1000px;
+    width: 100%;
+    padding: 26px 16px 24px 16px;
+    background-color: rgba(78, 164, 135, 0.2);
+    border-radius: 26px;
+    color: #333;
+
+    ol {
+        display: flex;
+        flex-direction: column;
+        font-size: clamp(16px, calc(13.714px + 0.714vw), 24px);
+        font-family: 'Palanquin';
+        padding-left: 24px; 
+    }
+
+}
+
+.pro-tips {
+    display: flex;
+    align-items: center;
+    height: 66px;
+    width: fit-content;
+    gap: 8px;
+    padding: 8px 18px 8px 14px;
+    background-color: rgba(78, 164, 135, 1);
+    border-radius: 10px;
+    transform: rotate(-13.67deg);
+    margin-left: clamp(-30px, calc(38.4px - 5vw), 0px);
+    margin-bottom: clamp(-5px, calc(18.4px - 5vw), 0px);;
+
+    img {
+        width: 53px;
+        height: 53px;
+        transform: rotate(10deg);
+
+    }
+
+    span {
+        font-size: 34px;
+        color: rgba(241, 201, 83, 1);
+        font-family: 'Palanquin';
+    }
+}
