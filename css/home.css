@@ -86,8 +86,8 @@
   main .content {
       padding: 120px 0;
 
-      .hightlights-section,
-      .contact-section {
+      #hightlights-section,
+      #contact-section {
           >p {
               text-align: center;
               margin-bottom: 80px;
