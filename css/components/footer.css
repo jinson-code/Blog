@@ -2,29 +2,29 @@ footer {
     background-color: var(--green);
 }
 
+/*
 .footer {
     width: 100%;
     display: flex;
     flex-direction: column;
     padding: 60px 120px;
     margin: 0px;
-
-}
+} */
 
 .footer-top {
-    width: 100%;
+  /*  width: 100%; */
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 60px 120px;
+    margin: 0px;
 }
 
 .footer-info {
-
     display: flex;
     justify-content: left;
     align-items: center;
     gap: 72px;
-
     color: white;
     font-size: 16px;
 
@@ -78,7 +78,7 @@ footer {
 }
 
 .footer-bottom {
-    width: 100%;
+    /*width: 100%; */
     background-color: var(--yellow);
     display: flex;
     justify-content: space-between;
