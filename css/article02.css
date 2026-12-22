@@ -6,6 +6,12 @@
     align-items: center;
 }
 
+.top-section {
+    display: flex;
+    flex-direction: column;
+    
+}
+
 .top-text {
     display: flex;
     padding-top: 48px;
