@@ -55,27 +55,6 @@ header {
     left: -5px;
 }
 
-.highlight-wrapper {
-    .highlight-vector.opacity {
-        opacity: 0.2;
-    }
-}
-
-.highlight-vector {
-    img.opacity {
-        opacity: 0.1;
-    }
-}
-
-img.opacity {
-    opacity: 0.1;
-}
-
-img.opacity:hover {
-    opacity: 0.5;
-}
-
-
 .faq-wrapper {
     width: 53px;
     height: 27px;
@@ -104,12 +83,56 @@ img.opacity:hover {
     left: -5px;
 }
 
-/* das hier funktioniert nicht 
+/* *********************************
+
+          L I N K   A C T I V
+
+*************************************/
+.nav-bar a:focus {
+    color: var(--yellow);
+}
+
+
+/************************************
+
+         H O V E R   E F F E K T
+
+*************************************/
+
+.nav-bar img.opacity {
+    opacity: 0;
+}
+
+.nav-bar img.opacity:hover {
+    opacity: 1;
+}
+
 .highlight-wrapper a:hover {
-    #highlight_vector.opacity {
+    img.opacity {
         opacity: 1;
     }
-}*/
+}
+
+/*
+.highlight-wrapper {
+    .highlight-vector.opacity {
+        opacity: 0;
+    }
+} */
+
+/*
+.highlight-vector {
+    img.opacity {
+        opacity: 0;
+    }
+} */
+
+ /*das hier funktioniert nicht */ 
+.highlight-wrapper a:hover::after {
+    .highlight-vector img.opacity {
+        opacity: 1;
+    }
+}
 
 /*
 #highlights:hover::before {
@@ -144,10 +167,11 @@ img.opacity:hover {
     color: var(--yellow);
 } */
 
-.nav-bar a:focus {
-    color: var(--yellow);
-}
+/************************************
 
+           M E D I A   S C R E E N
+
+*************************************/
 @media screen and (max-width: 720px) {
 
     .nav-bar {
@@ -163,7 +187,4 @@ img.opacity:hover {
             height: 56px;
         }
     }
-
-
-
 }
