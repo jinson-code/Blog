@@ -50,9 +50,7 @@ footer {
     font-size: 18px;
 }
 
-.nav-bar-social-icons {
-    position: absolute;
-}
+
 
 .nav-bar-social-icons ul {
     display: flex;
@@ -152,6 +150,7 @@ footer {
 @media screen and (max-width: 720px) {
 
     .nav-bar-social-icons {
+        position: absolute;
         bottom: 30px;
         right: 24px;
     }
