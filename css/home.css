@@ -1,5 +1,9 @@
   :root {
-      --border-faq: 8px;
+      --border-small: 8px;
+      --border-big: 100px;
+      --white: white;
+      --gap-small: 8px;
+      --font-weight-bold: 700;
   }
 
   * {
@@ -8,7 +12,7 @@
 
   .content {
       flex-direction: column;
-      gap: 120px;
+      gap: calc(var(--gap-small) * 15);
       max-width: clamp(1440px, calc(33.3333vw + 960px), 1600px);
   }
 
@@ -23,35 +27,29 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 8px;
+      gap: var(--gap-small);
   }
 
   h3 {
-      color: white;
+      color: var(--white);
   }
 
   a {
-    font-size: var(--font-size);
-    text-decoration: none;
+      font-size: var(--font-size);
+      text-decoration: none;
 
-     &:hover {
-                font-weight: 700;
-              }
+      &:hover {
+          font-weight: var(--font-weight-bold);
+      }
   }
 
   .hero {
-      position: relative;
-
       img {
           display: block;
           width: 100%;
-          height: 777px;
+          height: clamp(777px, calc(46.5553vw + 106.1378px), 1000px);
           object-fit: cover;
           object-position: 30% center;
-
-          @media (min-width: 1441px) {
-              height: clamp(777px, calc(46.5553vw + 106.1378px), 1000px);
-          }
 
           @media (min-width: 1600px) {
               object-position: center bottom;
@@ -63,7 +61,7 @@
           position: absolute;
           inset: 0;
           display: flex;
-          gap: 16px;
+          gap: calc(var(--gap-small) * 2);
           justify-content: center;
           padding-bottom: 300px;
 
@@ -77,7 +75,8 @@
           }
 
           @media (min-width: 2500px) {
-              max-width: clamp(1600px, calc(187.5vw - 1100px), 2500px);
+              max-width: 2500px;
+              ;
 
           }
 
@@ -87,16 +86,16 @@
   main .content {
       padding: 120px 0;
 
-      .hightlights-section,
-      .contact-section {
+      #hightlights-section,
+      #contact-section {
           >p {
               text-align: center;
-               margin-bottom: 80px;
+              margin-bottom: 80px;
 
           }
 
           .slider_a p {
-              color: white;
+              color: var(--white);
           }
       }
 
@@ -119,7 +118,7 @@
       justify-content: center;
       align-items: flex-end;
 
-      border-top-right-radius: 100px;
+      border-top-right-radius: var(--border-big);
 
       input[type="radio"] {
           appearance: none;
@@ -127,11 +126,11 @@
           height: 28px;
           margin: 0 8px 20px;
           padding: 0;
-          border-radius: 16px;
+          border-radius: calc(var(--border-small) * 2);
           cursor: pointer;
           z-index: 2;
           transition: all 0.3s ease-in-out;
-          background-color: white;
+          background-color: var(--white);
 
           &:checked {
               background-color: var(--yellow);
@@ -181,17 +180,19 @@
 
       .slider_a_element {
           padding: 100px 0 0 100px;
+          background-repeat: no-repeat;
+          background-size: cover;
 
           .slider-text {
               display: flex;
               flex-direction: column;
-              gap: 16px;
+              gap: calc(var(--gap-small) * 2);
               width: 881px;
               height: 229px;
               padding: 24px;
               background-color: rgba(255, 255, 255, 0.3);
               backdrop-filter: blur(10px);
-              color: white;
+              color: var(--white);
 
               p {
                   text-align: left;
@@ -203,11 +204,7 @@
                       overflow: hidden;
                       margin: 0;
                   }
-
-
               }
-
-             
 
               @media (max-width: 1039px) {
                   width: unset;
@@ -221,42 +218,30 @@
 
       }
 
-      .element_one,
-      .element_two,
-      .element_tree,
-      .element_four {
-          background-repeat: no-repeat;
-          background-size: cover;
-
-      }
-
       .element_one {
           background-image: url(../assets/img/home-carousel-01.jpg);
       }
-
       .element_two {
           background-image: url(../assets/img/home-carousel-02.jpg);
       }
-
       .element_tree {
           background-image: url(../assets/img/home-carousel-03.jpg);
       }
-
       .element_four {
           background-image: url(../assets/img/home-carousel-04.png);
       }
 
   }
 
-  
+
   .accordion {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: calc(var(--gap-small) * 2);
 
       details {
           background-color: var(--yellow);
-          border-radius: var(--border-faq);
+          border-radius: var(--border-small);
           padding: 16px;
 
 
@@ -273,15 +258,15 @@
 
           summary {
               cursor: pointer;
-              font-weight: 700;
+              font-weight: var(--font-weight-bold);
               font-size: var(--font-size);
           }
 
           p {
               margin-top: 15px;
               padding: 16px;
-              background-color: white;
-              border-radius: var(--border-faq);
+              background-color: var(--white);
+              border-radius: var(--border-small);
           }
 
       }
@@ -295,7 +280,7 @@
       label {
           display: flex;
           flex-direction: column;
-          gap: 16px;
+          gap: calc(var(--gap-small) * 2);
           font-size: var(--font-size);
 
           span {
@@ -317,7 +302,6 @@
       textarea {
           min-height: 60.8px;
           field-sizing: content;
-          width: 100%;
           resize: none;
       }
 
@@ -330,7 +314,7 @@
           flex-direction: row;
           justify-content: center;
           align-items: center;
-          gap: 8px;
+          gap: var(--gap-small);
 
           input {
               width: 18px;
@@ -342,10 +326,6 @@
 
           a {
               color: var(--green);
-
-              &:hover {
-                  font-weight: 700;
-              }
           }
       }
 
@@ -369,7 +349,7 @@
           &:active {
               border: 1px solid var(--brown);
               color: var(--brown);
-              background-color: white;
+              background-color: var(--white);
               text-shadow: none;
           }
 
