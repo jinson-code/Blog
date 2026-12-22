@@ -18,6 +18,10 @@
   }
 }
 
+.statistics-section {
+  padding-bottom: clamp(24px, 5vw + 8px, 80px);
+}
+
 .statistics-container {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
