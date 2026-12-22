@@ -1,0 +1,190 @@
+header {
+    max-width: 1440px;
+    background-color: var(--green);
+}
+
+.header {
+
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 102px;
+    margin: 0px;
+    padding-left: 146px;
+    padding-right: 120px;
+    padding-top: 32px;
+    padding-bottom: 32px;
+
+    .header img {
+        width: 72px;
+        height: 72px;
+    }
+}
+
+.nav-bar {
+    display: flex;
+}
+
+.nav-bar ul {
+    display: flex;
+    justify-content: left;
+    gap: 72px;
+    list-style-type: none;
+}
+
+.nav-bar a {
+    color: white;
+    font-family: 'Arima';
+    font-weight: 700;
+    font-weight: bold;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.highlight-wrapper {
+    width: 113.93;
+    height: 27.13;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.highlight-vector {
+    position: absolute;
+    top: 15px;
+    left: -5px;
+}
+
+.faq-wrapper {
+    width: 53px;
+    height: 27px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.faq-vector {
+    position: absolute;
+    top: 20px;
+    left: -5px;
+}
+
+.contact-wrapper {
+    width: 88px;
+    height: 23px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-vector {
+    position: absolute;
+    top: 17px;
+    left: -5px;
+}
+
+/* *********************************
+
+          L I N K   A C T I V
+
+*************************************/
+.nav-bar a:focus {
+    color: var(--yellow);
+}
+
+
+/************************************
+
+         H O V E R   E F F E K T
+
+*************************************/
+
+.nav-bar img.opacity {
+    opacity: 0;
+}
+
+.nav-bar img.opacity:hover {
+    opacity: 1;
+}
+
+.highlight-wrapper a:hover {
+    img.opacity {
+        opacity: 1;
+    }
+}
+
+/*
+.highlight-wrapper {
+    .highlight-vector.opacity {
+        opacity: 0;
+    }
+} */
+
+/*
+.highlight-vector {
+    img.opacity {
+        opacity: 0;
+    }
+} */
+
+ /*das hier funktioniert nicht */ 
+.highlight-wrapper a:hover::after {
+    .highlight-vector img.opacity {
+        opacity: 1;
+    }
+}
+
+/*
+#highlights:hover::before {
+    #highlight_vector.opacity {
+        opacity: 0;
+    }   
+}
+
+#highlights:hover::after {
+    #highlight_vector.opacity {
+        opacity: 1.0;
+    }
+}
+*/
+
+/*
+#highlights:hover {
+    content: url(/assets/icons/highlights_hover.svg);
+}
+
+#faq:hover {
+    content: url(/assets/icons/faq_hover.svg);
+}
+
+#contact:hover {
+    content: url(/assets/icons/contact_hover.svg);
+}
+    */
+
+/*
+#highlights:active {
+    color: var(--yellow);
+} */
+
+/************************************
+
+           M E D I A   S C R E E N
+
+*************************************/
+@media screen and (max-width: 720px) {
+
+    .nav-bar {
+        display: none;
+    }
+
+    .header {
+        padding: 5px 16px 5px 16px;
+        justify-content: center;
+
+        .header img {
+            width: 56px;
+            height: 56px;
+        }
+    }
+}
