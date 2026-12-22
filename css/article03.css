@@ -6,6 +6,10 @@
   gap: clamp(40px, calc(4.4643vw + 25.7143px), 90px);
 }
 
+.article-content {
+  padding-bottom: clamp(80px, calc(105.7143px - 1.7857vw), 100px);
+}
+
 .rain-graph {
   display: flex;
   flex-direction: column;
@@ -16,10 +20,6 @@
     width: clamp(285px, calc(31.6964vw + 183.5714px), 640px);
     height: clamp(180px, calc(22.3214vw + 108.5714px), 430px);
   }
-}
-
-.statistics-section {
-  padding-bottom: clamp(24px, 5vw + 8px, 80px);
 }
 
 .statistics-container {

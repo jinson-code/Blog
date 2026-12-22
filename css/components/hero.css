@@ -21,6 +21,7 @@
 
     .article-subtitle {
       font-size: clamp(20px, calc(1.7857vw + 14.2857px), 40px);
+      font-weight: 600;
       color: var(--green);
     }
     .article-description {
@@ -73,7 +74,7 @@
 }
 
 @media screen and (max-width: 767px) {
-  .hero .content {
+  .hero {
     flex-direction: column;
     align-items: center;
     gap: 24px;
