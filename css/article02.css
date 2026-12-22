@@ -13,13 +13,14 @@
 
 .video-container {
     /*min-width: 345px; */
-    /*max-width: 931px;*/
+   max-width: 931px;
+   width: 100%;
     /*max-width: 134.92753dvw; */
-    width: clamp (345px, 134.92753dvw, 931px);
+    /*width: clamp (345px, 134.92753dvw, 931px); */
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 88px;   
+    padding-block: 88px;   
 }
 
 video {
