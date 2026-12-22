@@ -1,12 +1,17 @@
-.header {
-    width: 100%;
+header {
+    max-width: 1440px;
     background-color: var(--green);
+}
+
+.header {
+
     display: flex;
     justify-content: left;
     align-items: center;
     gap: 102px;
     margin: 0px;
     padding-left: 146px;
+    padding-right: 120px;
     padding-top: 32px;
     padding-bottom: 32px;
 
@@ -17,11 +22,10 @@
 }
 
 .nav-bar {
-    width: 100%;
+    display: flex;
 }
 
 .nav-bar ul {
-    width: 100%;
     display: flex;
     justify-content: left;
     gap: 72px;
@@ -37,6 +41,91 @@
     text-decoration: none;
 }
 
+.highlight-wrapper {
+    width: 113.93;
+    height: 27.13;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.highlight-vector {
+    position: absolute;
+    top: 15px;
+    left: -5px;
+}
+
+.highlight-wrapper {
+    .highlight-vector.opacity {
+        opacity: 0.2;
+    }
+}
+
+.highlight-vector {
+    img.opacity {
+        opacity: 0.1;
+    }
+}
+
+img.opacity {
+    opacity: 0.1;
+}
+
+img.opacity:hover {
+    opacity: 0.5;
+}
+
+
+.faq-wrapper {
+    width: 53px;
+    height: 27px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.faq-vector {
+    position: absolute;
+    top: 20px;
+    left: -5px;
+}
+
+.contact-wrapper {
+    width: 88px;
+    height: 23px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-vector {
+    position: absolute;
+    top: 17px;
+    left: -5px;
+}
+
+/* das hier funktioniert nicht 
+.highlight-wrapper a:hover {
+    #highlight_vector.opacity {
+        opacity: 1;
+    }
+}*/
+
+/*
+#highlights:hover::before {
+    #highlight_vector.opacity {
+        opacity: 0;
+    }   
+}
+
+#highlights:hover::after {
+    #highlight_vector.opacity {
+        opacity: 1.0;
+    }
+}
+*/
+
+/*
 #highlights:hover {
     content: url(/assets/icons/highlights_hover.svg);
 }
@@ -48,6 +137,7 @@
 #contact:hover {
     content: url(/assets/icons/contact_hover.svg);
 }
+    */
 
 /*
 #highlights:active {
@@ -58,14 +148,22 @@
     color: var(--yellow);
 }
 
-@media screen and (max-width: 900px) {
-    .nav-bar a {
+@media screen and (max-width: 720px) {
+
+    .nav-bar {
         display: none;
     }
 
     .header {
-        justify-content: space-between;
+        padding: 5px 16px 5px 16px;
+        justify-content: center;
 
+        .header img {
+            width: 56px;
+            height: 56px;
+        }
     }
+
+
 
 }
