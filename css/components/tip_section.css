@@ -1,4 +1,5 @@
-.tip-section .content {
+.tip-section, 
+.article-content {
     display: flex;
     flex-direction: column;
     padding-top: clamp(24px, calc(5vw + 8px), 80px);
