@@ -24,6 +24,7 @@ footer {
 .footer-info {
     display: flex;
     justify-content: left;
+    /*align-items: center;*/
     gap: 72px;
     color: white;
     font-size: 16px;
@@ -38,7 +39,7 @@ footer {
 
     display: flex;
     justify-content: left;
-    align-items: center;
+   /* align-items: center; */
     gap: 4px;
 
     img {
@@ -49,7 +50,6 @@ footer {
     p {
         color: var(--white);
     }
-
     font-size: 18px;
 }
 
@@ -202,4 +202,15 @@ footer {
     #mobil-menu-bar {
         display: none;
     }
+}
+
+@media screen and (max-width: 350px){
+    .nav-bar-social-icons ul {
+        gap: 8px;
+        img {
+            width: 22px !important;
+            height: auto;
+        }
+    }
+    
 }
