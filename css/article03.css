@@ -6,10 +6,6 @@
   gap: clamp(40px, calc(4.4643vw + 25.7143px), 90px);
 }
 
-.article-content {
-  padding-bottom: clamp(80px, calc(105.7143px - 1.7857vw), 100px);
-}
-
 .rain-graph {
   display: flex;
   flex-direction: column;
