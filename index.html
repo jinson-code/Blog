@@ -1,127 +1,198 @@
 <!doctype html>
-<html lang="de">
-  <head>
+<html lang="en">
+
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Startseite Travel-Blog</title>
+    <title>Homepage Travel-Blog</title>
 
     <link rel="icon" type="image/svg" href="assets/img/logo.svg" />
     <link rel="stylesheet" href="css/global.css" />
-    <link rel="stylesheet" href="css/components/footer.css" />
-  </head>
+    <link rel="stylesheet" href="css/components/header.css" />
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/components/footer.css">
 
-  <body>
-    <header>Auf Ulrich warten</header>
-    <main>
-      <div class="hero">
-        <img src="assets/img/home-hero-background.jpg" alt="" />
-        <div class="content">
-          <h1>Cappadocia</h1>
-          <p>
-            From sunrise balloons to hidden cave dwellings, every moment feels
-            unreal in the best way.
-          </p>
+</head>
+
+<body>
+
+    <header>
+        <div class="header">
+            <img src="./assets/img/travel-blog-logo.png" alt="Travelblog Logo" />
+            <nav class="nav-bar">
+                <ul>
+                    <li>
+                        <div class="highlight-wrapper">
+                            <a href="index.html#hightlights-section">Highlights</a>
+                            <img class="highlight-vector opacity" src="./assets/icons/highlights_vector.svg" alt="" />
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="faq-wrapper">
+                            <a href="index.html#faq-section">FAQ</a>
+                            <img class="faq-vector opacity" src="./assets/icons/faq_vector.svg" alt="" />
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="contact-wrapper">
+                            <a href="index.html#contact-section">Contact</a>
+                            <img class="contact-vector opacity" src="./assets/icons/contact_vector.svg" alt="" />
+                        </div>
+                    </li>
+
+                </ul>
+            </nav>
         </div>
-      </div>
-      <div class="content">
-        <section class="hightlights-section">
-          <h2 class="green-font">
-            <img src="assets/icons/highlights.svg" alt="" />Highlights
-          </h2>
-          <p>
-            From the vibrant cultures of Asia to the sun-drenched islands of the
-            Caribbean and the serene<br />
-            landscapes of Scandinavia, each destination offers a distinct way to
-            explore the world.
-          </p>
-          <img
-            src="assets/img/home-carousel-01.jpg"
-            width="100%"
-            alt="Slider"
-          />
-        </section>
-        <section class="faq-section">
-          <h2><img src="assets/icons/faq.svg" alt="" />Fragen</h2>
-          <div class="accordion">
-            <details name="accordion">
-              <summary>What’s the story behind my travel blog?</summary>
-              <p>
-                This blog grew out of my passion for exploring new places,
-                discovering different cultures, and sharing experiences that
-                inspire others to travel.
-              </p>
-            </details>
+    </header>
 
-            <details name="accordion">
-              <summary>How do I plan, document, and share my travels?</summary>
-              <p>
-                I combine careful planning with spontaneous discoveries,
-                capturing my journeys through photography, personal stories, and
-                practical travel tips.
-              </p>
-            </details>
 
-            <details name="accordion">
-              <summary>
-                How can brands, companies, or fellow creators collaborate with
-                me or get in touch?
-              </summary>
-              <p>
-                I’m always open to creative collaborations and exciting
-                partnerships. Feel free to reach out through my contact form.
-              </p>
-            </details>
+    <main>
+        <div class="hero">
+            <img src="assets/img/home-hero-background.jpg" alt="" />
+            <div class="content">
+                <h1>Cappadocia</h1>
+                <p>
+                    From sunrise balloons to hidden cave dwellings, every moment feels
+                    unreal in the best way.
+                </p>
+            </div>
+        </div>
+        <div class="content">
+            <section id="hightlights-section">
+                <h2 class="green-font"><img src="assets/icons/highlights.svg" alt="highlights_icon">Highlights</h2>
+                <p>From the vibrant cultures of Asia to the sun-drenched islands of the Caribbean and the serene<br>
+                    landscapes of Scandinavia, each destination offers a distinct way to explore the world. </p>
+                <section class="slider_a">
+                    <input type="radio" name="slider" value="one" checked>
+                    <input type="radio" name="slider" value="two">
+                    <input type="radio" name="slider" value="tree">
+                    <input type="radio" name="slider" value="four">
 
-            <details name="accordion">
-              <summary>
-                How can readers support this blog and the work behind it?
-              </summary>
-              <p>
-                You can support my work by reading and sharing my articles,
-                following my journey, and recommending the blog to fellow
-                travellers.
-              </p>
-            </details>
-          </div>
-        </section>
-        <section class="contact-section">
-          <h2><img src="assets/icons/contact.svg" alt="" /> Kontakt</h2>
-          <p>
-            Have a question or an idea to collaborate?<br />
-            Get in touch—I’d love to hear from you and explore how we can work
-            together.
-          </p>
-          <form class="contact-form">
-            <label>
-              What's your name?
-              <input type="text" name="firstname" required />
-            </label>
 
-            <label>
-              What's your email?
-              <input type="text" name="lastname" required />
-            </label>
+                    <div class="slider_a_wrapper">
+                        <div class="slider_a_element element_one">
+                            <div class="slider-text">
+                                <h3>The World’s Most Breathtaking Beaches</h3>
+                                <p>From powder-soft white sands to dramatic coastlines kissed by turquoise waves, these
+                                    beaches are more than destinations — they’re feelings.</p>
+                                <a href="article01.html">Read More</a>
+                            </div>
+                        </div>
+                        <div class="slider_a_element element_two">
+                            <div class="slider-text">
+                                <h3>Copenhagen in 3 Days: Big Experiences, Smart Spending</h3>
+                                <p>Discover Copenhagen, where historic charm meets modern design, vibrant cycling
+                                    culture and waterfront living.</p>
+                                <a href="article02.html">Read More</a>
+                            </div>
+                        </div>
+                        <div class="slider_a_element element_tree">
+                            <div class="slider-text">
+                                <h3>Pattaya Pulse:
+                                    Food, Sun and Neon Nights</h3>
+                                <p>From bustling promenades to nearby islands, the city offers an energetic and diverse
+                                    escape. Discover Pattaya City, with vibrant nightlife and rich cultural landmarks.
+                                </p>
+                                <a href="article03.html">Read More</a>
+                            </div>
+                        </div>
+                        <div class="slider_a_element element_four">
+                            <div class="slider-text">
+                                <h3>Mountain Fuji</h3>
+                                <p>The most iconic mountain and an active volcano located about 100 kilometers southwest
+                                    of Tokyo. Written with the characters for “wealth” and “samurai,” Fuji’s name evokes
+                                    a sense of strength, honor, and enduring prestige.</p>
+                                <a href="#">Read More</a>
+                            </div>
+                        </div>
 
-            <label class="message">
-              How can I help?
-              <input type="text" name="message" required />
-            </label>
+                    </div>
+                </section>
+            </section>
+            <section id="faq-section">
+                <h2><img src="assets/icons/faq.svg" alt="" />Fragen</h2>
+                <div class="accordion">
+                    <details name="accordion">
+                        <summary>What’s the story behind my travel blog?</summary>
+                        <p>
+                            This blog grew out of my passion for exploring new places,
+                            discovering different cultures, and sharing experiences that
+                            inspire others to travel.
+                        </p>
+                    </details>
 
-            <label class="privacy">
-              <input type="checkbox" name="privacy" required />
-              <span>
-                I've read the
-                <a href="privacy-policy.html">Privacy Policy</a>
-                and agree to the processing of my data as outlined.
-              </span>
-            </label>
+                    <details name="accordion">
+                        <summary>How do I plan, document, and share my travels?</summary>
+                        <p>
+                            I combine careful planning with spontaneous discoveries,
+                            capturing my journeys through photography, personal stories, and
+                            practical travel tips.
+                        </p>
+                    </details>
 
-            <button type="submit">Send</button>
-          </form>
-        </section>
-      </div>
+                    <details name="accordion">
+                        <summary>
+                            How can brands, companies, or fellow creators collaborate with
+                            me or get in touch?
+                        </summary>
+                        <p>
+                            I’m always open to creative collaborations and exciting
+                            partnerships. Feel free to reach out through my contact form.
+                        </p>
+                    </details>
+
+                    <details name="accordion">
+                        <summary>
+                            How can readers support this blog and the work behind it?
+                        </summary>
+                        <p>
+                            You can support my work by reading and sharing my articles,
+                            following my journey, and recommending the blog to fellow
+                            travellers.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section id="contact-section">
+                <h2><img src="assets/icons/contact.svg" alt="" /> Kontakt</h2>
+                <p>
+                    Have a question or an idea to collaborate?<br />
+                    Get in touch—I’d love to hear from you and explore how we can work
+                    together.
+                </p>
+                <form class="contact-form">
+                    <label>
+                        What's your name?
+                        <input type="text" name="firstname" required />
+                    </label>
+
+                    <label>
+                        What's your email?
+                        <input type="text" name="lastname" required />
+                    </label>
+
+                    <label class="message">
+                        How can I help?
+                        <!--<input type="text" name="message" required />-->
+                        <textarea id="subject" name="message" required></textarea>
+                    </label>
+
+                    <label class="privacy">
+                        <input type="checkbox" name="privacy" required />
+                        <span>
+                            I've read the
+                            <a href="#">Privacy Policy</a>
+                            and agree to the processing of my data as outlined.
+                        </span>
+                    </label>
+
+                    <button type="submit">Send</button>
+                </form>
+            </section>
+        </div>
     </main>
-
     <footer>
       <section class="footer-top">
         <div class="footer-info">
@@ -130,7 +201,7 @@
             <p>Travel Blog 2026</p>
           </div>
           <a href="imprint.html">Imprint</a>
-          <a href="">Cookie Preferences</a>
+          <a href="#">Cookie Preferences</a>
         </div>
         <nav class="nav-bar-social-icons">
           <ul>
@@ -175,7 +246,6 @@
       </section>      
     </footer>
 
-    
     <section id="mobil-menu-bar" class="footer-bottom">
         <nav class="menu-bar-mob">
           <ul>
@@ -212,5 +282,9 @@
           </ul>
         </nav>
       </section>
-  </body>
+
+</body>
+
+    
+    
 </html>
