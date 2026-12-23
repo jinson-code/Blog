@@ -97,6 +97,11 @@ h3 {
   color: var(--brown);
 }
 
+a {
+  font-size: var(--font-size);
+  text-decoration: none;
+}
+
 p {
   font-size: clamp(16px, calc(0.7143vw + 13.7143px), 24px);
 }
