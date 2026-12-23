@@ -1,0 +1,205 @@
+footer {
+    background-color: var(--green);
+}
+
+/*
+.footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 60px 120px;
+    margin: 0px;
+} */
+
+.footer-top {
+    position: relative;
+    /*  width: 100%; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 120px;
+    margin: 0px;
+}
+
+.footer-info {
+    display: flex;
+    justify-content: left;
+    gap: 72px;
+    color: white;
+    font-size: 16px;
+
+    a {
+        color: white;
+        text-decoration: none;
+    }
+}
+
+.copyright {
+
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 4px;
+
+    img {
+        width: 24px;
+        height: 24px;
+    }
+
+    p {
+        color: var(--white);
+    }
+
+    font-size: 18px;
+}
+
+
+
+.nav-bar-social-icons ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    gap: 16px;
+}
+
+#tiktok-logo,
+#facebook-logo,
+#instagram-logo {
+    width: 32px;
+    height: 32px;
+}
+
+#youtube-logo {
+    width: 44px;
+    height: 32px;
+}
+
+.footer-bottom {
+    /*width: 100%; */
+    background-color: var(--yellow);
+    display: flex;
+    justify-content: space-between;
+    /*align-items: center;*/
+    margin: 0px;
+    gap: 64px;
+}
+
+.menu-bar-mob {
+    width: 100%;
+    gap: 48px;
+}
+
+.menu-bar-mob ul {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+#home-logo {
+    width: 31px;
+    height: 34px;
+}
+
+#highlights-logo {
+    width: 32.59px;
+    height: 32.59px;
+}
+
+#faq-logo {
+    width: 30px;
+    height: 34.33px;
+}
+
+#contact-logo {
+    width: 30px;
+    height: 34.29px;
+}
+
+@media screen and (max-width: 1200px) {
+    .footer-info {
+        gap: clamp(30px, 5dvw, 60px);
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .footer-info {
+        gap: clamp(15px, 3dvw, 40px);
+    }
+}
+
+@media screen and (max-width: 850px) {
+    .footer-top {
+        justify-content: space-between;
+    }
+
+    .footer-info {
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 8px;
+    }
+
+    .footer-info {
+        :first-child {
+            order: 3;
+        }
+
+        :nth-child(2) {
+            order: 1;
+        }
+
+        :nth-child(3) {
+            order: 2;
+        }
+    }
+
+    .copyright {
+        :first-child {
+            order: 1;
+        }
+
+        :nth-child {
+            order: 2;
+        }
+    }
+}
+
+@media screen and (max-width: 720px) {
+
+    .nav-bar-social-icons {
+        position: absolute;
+        bottom: 30px;
+        right: 24px;
+    }
+
+    .copyright {
+        font-size: 16px;
+    }
+
+    .footer-top {
+        padding: 30px 24px;
+    }
+
+    .menu-bar-mob {
+        padding: 24px 25px;
+    }
+
+    #tiktok-logo,
+    #facebook-logo,
+    #instagram-logo {
+        width: 24px;
+        height: 24px;
+    }
+
+    #youtube-logo {
+        width: 33px;
+        height: 24px;
+    }
+}
+
+@media screen and (min-width: 720px) {
+    #mobil-menu-bar {
+        display: none;
+    }
+}
