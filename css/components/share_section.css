@@ -1,9 +1,9 @@
 .share-section {
     display: flex;
     flex-direction: column;
-    padding-top: clamp(24px, calc(5vw + 8px), 80px);
     padding-bottom: 48px;
     align-items: center;
+    padding-bottom: clamp(80px, calc(105.7143px - 1.7857vw), 100px);
 
     p {
         text-align: center;
